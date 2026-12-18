@@ -1,0 +1,16 @@
+# Profil du TP : conserve les donnees entre deux demarrages et expose Swagger UI.
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+app:
+  jwt:
+    ttl-seconds: ${JWT_TTL_SECONDS:900}
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html

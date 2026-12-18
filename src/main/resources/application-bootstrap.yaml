@@ -1,0 +1,7 @@
+# Profil a activer EN COMPLEMENT de tp, uniquement pour creer le premier ADMIN.
+# SPRING_PROFILES_ACTIVE=tp,bootstrap
+app:
+  bootstrap-admin:
+    name: ${BOOTSTRAP_ADMIN_NAME}
+    email: ${BOOTSTRAP_ADMIN_EMAIL}
+    password: ${BOOTSTRAP_ADMIN_PASSWORD}

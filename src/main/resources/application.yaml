@@ -1,0 +1,32 @@
+# Configuration commune. Aucun secret ici : tout vient des variables d'environnement.
+# Si DB_URL, DB_USERNAME, DB_PASSWORD ou JWT_SECRET_BASE64 manque, l'application refuse de demarrer.
+spring:
+  application:
+    name: HelloSpring
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none   # "update" est reserve au profil tp
+
+app:
+  jwt:
+    secret-base64: ${JWT_SECRET_BASE64}
+    ttl-seconds: ${JWT_TTL_SECONDS}
+
+springdoc:
+  api-docs:
+    enabled: false   # active uniquement dans le profil tp
+  swagger-ui:
+    enabled: false
+
+
+server:
+  port: 8081
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-binding-errors: never
